@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "claudevisuals",
+  "version": "${version}",
+  "name": "Claude Visuals",
+  "description": "Клиентский визуальный мод: HUD, Fullbright, Zoom. Меню открывается на Right Shift.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.claudevisuals.ClaudeVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

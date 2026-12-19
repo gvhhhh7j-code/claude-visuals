@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "claudevisuals",
+  "version": "${version}",
+  "name": "Cloude Visual",
+  "description": "Cloude Visual: HUD, прицелы, Fullbright, Zoom, эффекты экрана. Меню на Right Shift.",
+  "authors": [],
+  "license": "MIT",
+  "icon": "assets/claudevisuals/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.claudevisuals.ClaudeVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
